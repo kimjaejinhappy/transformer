@@ -1,0 +1,16 @@
+# Datasets
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Training artifacts (체크포인트 · 학습 곡선 · attention map 등)
+runs/
+*.pth
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
